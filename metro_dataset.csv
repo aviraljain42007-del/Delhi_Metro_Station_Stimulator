@@ -1,0 +1,81 @@
+line,station,next_station,time
+Blue,Dwarka Sector 21,Dwarka Sector 8,3
+Blue,Dwarka Sector 8,Dwarka Sector 9,3
+Blue,Dwarka Sector 9,Dwarka Sector 10,3
+Blue,Dwarka Sector 10,Dwarka Sector 11,2
+Blue,Dwarka Sector 11,Dwarka Sector 12,3
+Blue,Dwarka Sector 12,Dwarka Sector 13,2
+Blue,Dwarka Sector 13,Dwarka Sector 14,3
+Blue,Dwarka Sector 14,Dwarka,3
+Blue,Dwarka,Dwarka Mor,3
+Blue,Dwarka Mor,Nawada,3
+Blue,Nawada,Uttam Nagar West,3
+Blue,Uttam Nagar West,Uttam Nagar East,2
+Blue,Uttam Nagar East,Janakpuri West,3
+Blue,Janakpuri West,Janakpuri East,3
+Blue,Janakpuri East,Tilak Nagar,3
+Blue,Tilak Nagar,Subhash Nagar,3
+Blue,Subhash Nagar,Tagore Garden,3
+Blue,Tagore Garden,Rajouri Garden,3
+Blue,Rajouri Garden,Ramesh Nagar,3
+Blue,Ramesh Nagar,Moti Nagar,3
+Blue,Moti Nagar,Kirti Nagar,3
+Blue,Kirti Nagar,Shadipur,3
+Blue,Shadipur,Patel Nagar,3
+Blue,Patel Nagar,Rajendra Place,3
+Blue,Rajendra Place,Karol Bagh,3
+Blue,Karol Bagh,Jhandewalan,3
+Blue,Jhandewalan,RK Ashram Marg,3
+Blue,RK Ashram Marg,Rajiv Chowk,3
+Blue,Rajiv Chowk,Barakhamba Road,3
+Blue,Barakhamba Road,Mandi House,2
+Blue,Mandi House,Supreme Court,2
+Blue,Supreme Court,Indraprastha,3
+Blue,Indraprastha,Yamuna Bank,3
+Blue,Yamuna Bank,Akshardham,4
+Blue,Akshardham,Mayur Vihar-I,3
+Blue,Mayur Vihar-I,Mayur Vihar Extension,3
+Blue,Mayur Vihar Extension,New Ashok Nagar,3
+Blue,New Ashok Nagar,Noida Sector 15,3
+Blue,Noida Sector 15,Noida Sector 16,2
+Blue,Noida Sector 16,Noida Sector 18,3
+Blue,Noida Sector 18,Botanical Garden,3
+Blue,Botanical Garden,Noida Golf Course,3
+Blue,Noida Golf Course,Noida City Centre,3
+Blue,Noida City Centre,Noida Sector 34,3
+Blue,Noida Sector 34,Noida Sector 52,3
+Blue,Noida Sector 52,Noida Sector 61,3
+Blue,Noida Sector 61,Noida Sector 59,3
+Blue,Noida Sector 59,Noida Sector 62,3
+Blue,Noida Sector 62,Noida Electronic City,3
+Blue Branch,Yamuna Bank,Laxmi Nagar,3
+Blue Branch,Laxmi Nagar,Nirman Vihar,3
+Blue Branch,Nirman Vihar,Preet Vihar,3
+Blue Branch,Preet Vihar,Karkarduma,3
+Blue Branch,Karkarduma,Anand Vihar ISBT,3
+Blue Branch,Anand Vihar ISBT,Kaushambi,3
+Blue Branch,Kaushambi,Vaishali,3
+Magenta,Janakpuri West,Dabri Mor,4
+Magenta,Dabri Mor,Dashrath Puri,3
+Magenta,Dashrath Puri,Palam,4
+Magenta,Palam,Sadar Bazaar Cantonment,3
+Magenta,Sadar Bazaar Cantonment,Terminal 1 IGI Airport,4
+Magenta,Terminal 1 IGI Airport,Shankar Vihar,5
+Magenta,Shankar Vihar,Vasant Vihar,4
+Magenta,Vasant Vihar,Munirka,3
+Magenta,Munirka,RK Puram,3
+Magenta,RK Puram,IIT Delhi,3
+Magenta,IIT Delhi,Hauz Khas,3
+Magenta,Hauz Khas,Panchsheel Park,3
+Magenta,Panchsheel Park,Chirag Delhi,3
+Magenta,Chirag Delhi,Greater Kailash,3
+Magenta,Greater Kailash,Nehru Enclave,3
+Magenta,Nehru Enclave,Kalkaji Mandir,3
+Magenta,Kalkaji Mandir,Okhla NSIC,3
+Magenta,Okhla NSIC,Sukhdev Vihar,3
+Magenta,Sukhdev Vihar,Jamia Millia Islamia,3
+Magenta,Jamia Millia Islamia,Okhla Vihar,3
+Magenta,Okhla Vihar,Jasola Vihar Shaheen Bagh,3
+Magenta,Jasola Vihar Shaheen Bagh,Kalindi Kunj,4
+Magenta,Kalindi Kunj,Okhla Bird Sanctuary,3
+Magenta,Okhla Bird Sanctuary,Botanical Garden,4
